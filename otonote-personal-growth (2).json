@@ -5,7 +5,7 @@
   "serverId": "global-en",
   "inventory": {
     "schemaVersion": 1,
-    "sourceReleaseId": "global-prod-remote-1-1-0-103-34bb374a-ef436dc5-a1ba9587e3255fddc96e2c88f511b18f-c1e5e2dca8254",
+    "sourceReleaseId": "global-prod-remote-1-1-0-301-3d7eee12-3b7a9dcd-4fd97dac48eadfeb72efd51c9b837872-c1e5e2dca8254",
     "memberCardIds": [
       "member-card-1",
       "member-card-2",
@@ -36,6 +36,7 @@
       "member-card-27",
       "member-card-28",
       "member-card-29",
+      "member-card-30",
       "member-card-31",
       "member-card-33",
       "member-card-34",
@@ -65,12 +66,14 @@
       "member-card-58",
       "member-card-59",
       "member-card-60",
+      "member-card-61",
       "member-card-62",
       "member-card-63",
       "member-card-64",
       "member-card-65",
       "member-card-66",
       "member-card-67",
+      "member-card-68",
       "member-card-69",
       "member-card-70",
       "member-card-71",
@@ -146,6 +149,7 @@
       "support-card-67",
       "support-card-68",
       "support-card-70",
+      "support-card-71",
       "support-card-72",
       "support-card-73",
       "support-card-74",
@@ -337,25 +341,32 @@
         "gekisouSkillLevel": 1
       },
       "member-card-27": {
-        "level": 60,
-        "rank": 2,
-        "awake": 3,
+        "level": 70,
+        "rank": 3,
+        "awake": 4,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
       },
       "member-card-28": {
-        "level": 60,
+        "level": 70,
         "rank": 5,
-        "awake": 3,
+        "awake": 4,
         "skillLevel": 3,
         "gekisouSkillLevel": 3
       },
       "member-card-29": {
-        "level": 60,
+        "level": 70,
         "rank": 5,
-        "awake": 3,
+        "awake": 4,
         "skillLevel": 4,
         "gekisouSkillLevel": 3
+      },
+      "member-card-30": {
+        "level": 70,
+        "rank": 1,
+        "awake": 4,
+        "skillLevel": 1,
+        "gekisouSkillLevel": 1
       },
       "member-card-31": {
         "level": 70,
@@ -365,9 +376,9 @@
         "gekisouSkillLevel": 1
       },
       "member-card-33": {
-        "level": 60,
+        "level": 70,
         "rank": 4,
-        "awake": 3,
+        "awake": 4,
         "skillLevel": 3,
         "gekisouSkillLevel": 3
       },
@@ -379,9 +390,9 @@
         "gekisouSkillLevel": 3
       },
       "member-card-35": {
-        "level": 60,
+        "level": 70,
         "rank": 2,
-        "awake": 3,
+        "awake": 4,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
       },
@@ -393,9 +404,9 @@
         "gekisouSkillLevel": 1
       },
       "member-card-37": {
-        "level": 60,
+        "level": 70,
         "rank": 2,
-        "awake": 3,
+        "awake": 4,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
       },
@@ -407,16 +418,16 @@
         "gekisouSkillLevel": 1
       },
       "member-card-39": {
-        "level": 60,
+        "level": 70,
         "rank": 2,
-        "awake": 3,
+        "awake": 4,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
       },
       "member-card-40": {
-        "level": 60,
-        "rank": 3,
-        "awake": 3,
+        "level": 70,
+        "rank": 5,
+        "awake": 4,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
       },
@@ -435,16 +446,16 @@
         "gekisouSkillLevel": 4
       },
       "member-card-43": {
-        "level": 60,
+        "level": 70,
         "rank": 1,
-        "awake": 3,
+        "awake": 4,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
       },
       "member-card-44": {
-        "level": 70,
-        "rank": 4,
-        "awake": 4,
+        "level": 80,
+        "rank": 5,
+        "awake": 5,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
       },
@@ -456,9 +467,9 @@
         "gekisouSkillLevel": 1
       },
       "member-card-46": {
-        "level": 60,
-        "rank": 2,
-        "awake": 3,
+        "level": 70,
+        "rank": 3,
+        "awake": 4,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
       },
@@ -478,7 +489,7 @@
       },
       "member-card-49": {
         "level": 60,
-        "rank": 3,
+        "rank": 4,
         "awake": 3,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
@@ -491,38 +502,38 @@
         "gekisouSkillLevel": 1
       },
       "member-card-51": {
-        "level": 70,
+        "level": 80,
         "rank": 1,
-        "awake": 3,
-        "skillLevel": 1,
+        "awake": 4,
+        "skillLevel": 3,
         "gekisouSkillLevel": 1
       },
       "member-card-52": {
-        "level": 70,
+        "level": 80,
         "rank": 2,
-        "awake": 3,
-        "skillLevel": 1,
-        "gekisouSkillLevel": 2
+        "awake": 4,
+        "skillLevel": 3,
+        "gekisouSkillLevel": 5
       },
       "member-card-53": {
         "level": 90,
-        "rank": 2,
+        "rank": 4,
         "awake": 5,
         "skillLevel": 4,
         "gekisouSkillLevel": 3
       },
       "member-card-54": {
-        "level": 70,
-        "rank": 2,
-        "awake": 3,
-        "skillLevel": 1,
-        "gekisouSkillLevel": 2
+        "level": 80,
+        "rank": 3,
+        "awake": 4,
+        "skillLevel": 3,
+        "gekisouSkillLevel": 5
       },
       "member-card-55": {
-        "level": 80,
+        "level": 90,
         "rank": 5,
-        "awake": 4,
-        "skillLevel": 2,
+        "awake": 5,
+        "skillLevel": 3,
         "gekisouSkillLevel": 2
       },
       "member-card-56": {
@@ -530,40 +541,47 @@
         "rank": 3,
         "awake": 4,
         "skillLevel": 3,
-        "gekisouSkillLevel": 1
+        "gekisouSkillLevel": 3
       },
       "member-card-57": {
         "level": 90,
         "rank": 5,
         "awake": 5,
-        "skillLevel": 4,
-        "gekisouSkillLevel": 4
+        "skillLevel": 5,
+        "gekisouSkillLevel": 5
       },
       "member-card-58": {
-        "level": 70,
+        "level": 80,
         "rank": 1,
-        "awake": 3,
-        "skillLevel": 1,
-        "gekisouSkillLevel": 1
+        "awake": 4,
+        "skillLevel": 3,
+        "gekisouSkillLevel": 3
       },
       "member-card-59": {
         "level": 80,
         "rank": 1,
         "awake": 4,
-        "skillLevel": 1,
-        "gekisouSkillLevel": 2
-      },
-      "member-card-60": {
-        "level": 80,
-        "rank": 5,
-        "awake": 4,
-        "skillLevel": 4,
+        "skillLevel": 3,
         "gekisouSkillLevel": 3
       },
+      "member-card-60": {
+        "level": 90,
+        "rank": 5,
+        "awake": 5,
+        "skillLevel": 4,
+        "gekisouSkillLevel": 5
+      },
+      "member-card-61": {
+        "level": 80,
+        "rank": 2,
+        "awake": 4,
+        "skillLevel": 1,
+        "gekisouSkillLevel": 1
+      },
       "member-card-62": {
-        "level": 70,
+        "level": 80,
         "rank": 1,
-        "awake": 3,
+        "awake": 4,
         "skillLevel": 1,
         "gekisouSkillLevel": 1
       },
@@ -593,12 +611,19 @@
         "rank": 3,
         "awake": 5,
         "skillLevel": 3,
-        "gekisouSkillLevel": 4
+        "gekisouSkillLevel": 5
       },
       "member-card-67": {
         "level": 80,
         "rank": 5,
         "awake": 5,
+        "skillLevel": 3,
+        "gekisouSkillLevel": 1
+      },
+      "member-card-68": {
+        "level": 80,
+        "rank": 1,
+        "awake": 4,
         "skillLevel": 3,
         "gekisouSkillLevel": 1
       },
@@ -749,8 +774,8 @@
         "rank": 5
       },
       "support-card-27": {
-        "level": 60,
-        "rank": 3
+        "level": 80,
+        "rank": 5
       },
       "support-card-28": {
         "level": 80,
@@ -761,7 +786,7 @@
         "rank": 5
       },
       "support-card-30": {
-        "level": 70,
+        "level": 80,
         "rank": 5
       },
       "support-card-31": {
@@ -773,15 +798,15 @@
         "rank": 5
       },
       "support-card-33": {
-        "level": 70,
+        "level": 80,
         "rank": 5
       },
       "support-card-34": {
-        "level": 50,
+        "level": 80,
         "rank": 5
       },
       "support-card-35": {
-        "level": 70,
+        "level": 80,
         "rank": 5
       },
       "support-card-36": {
@@ -789,15 +814,15 @@
         "rank": 5
       },
       "support-card-37": {
-        "level": 70,
-        "rank": 4
+        "level": 80,
+        "rank": 5
       },
       "support-card-38": {
         "level": 60,
         "rank": 3
       },
       "support-card-39": {
-        "level": 60,
+        "level": 80,
         "rank": 5
       },
       "support-card-40": {
@@ -805,11 +830,11 @@
         "rank": 5
       },
       "support-card-41": {
-        "level": 1,
-        "rank": 4
+        "level": 80,
+        "rank": 5
       },
       "support-card-42": {
-        "level": 1,
+        "level": 80,
         "rank": 5
       },
       "support-card-43": {
@@ -821,11 +846,11 @@
         "rank": 5
       },
       "support-card-45": {
-        "level": 50,
+        "level": 80,
         "rank": 5
       },
       "support-card-46": {
-        "level": 70,
+        "level": 80,
         "rank": 5
       },
       "support-card-47": {
@@ -833,7 +858,7 @@
         "rank": 4
       },
       "support-card-48": {
-        "level": 70,
+        "level": 80,
         "rank": 5
       },
       "support-card-49": {
@@ -841,12 +866,12 @@
         "rank": 5
       },
       "support-card-50": {
-        "level": 60,
+        "level": 80,
         "rank": 5
       },
       "support-card-51": {
-        "level": 60,
-        "rank": 2
+        "level": 70,
+        "rank": 3
       },
       "support-card-52": {
         "level": 60,
@@ -861,28 +886,28 @@
         "rank": 3
       },
       "support-card-55": {
-        "level": 1,
-        "rank": 1
+        "level": 60,
+        "rank": 2
       },
       "support-card-56": {
         "level": 70,
         "rank": 3
       },
       "support-card-57": {
-        "level": 70,
-        "rank": 3
+        "level": 80,
+        "rank": 4
       },
       "support-card-58": {
-        "level": 88,
+        "level": 90,
         "rank": 5
       },
       "support-card-59": {
-        "level": 60,
-        "rank": 4
+        "level": 90,
+        "rank": 5
       },
       "support-card-60": {
-        "level": 70,
-        "rank": 3
+        "level": 90,
+        "rank": 5
       },
       "support-card-61": {
         "level": 90,
@@ -897,7 +922,7 @@
         "rank": 5
       },
       "support-card-65": {
-        "level": 60,
+        "level": 70,
         "rank": 3
       },
       "support-card-67": {
@@ -912,8 +937,12 @@
         "level": 90,
         "rank": 5
       },
+      "support-card-71": {
+        "level": 60,
+        "rank": 2
+      },
       "support-card-72": {
-        "level": 1,
+        "level": 50,
         "rank": 1
       },
       "support-card-73": {
@@ -921,7 +950,7 @@
         "rank": 5
       },
       "support-card-74": {
-        "level": 69,
+        "level": 90,
         "rank": 5
       },
       "support-card-75": {
@@ -929,8 +958,8 @@
         "rank": 4
       },
       "support-card-76": {
-        "level": 50,
-        "rank": 1
+        "level": 90,
+        "rank": 5
       },
       "support-card-77": {
         "level": 80,
@@ -940,59 +969,59 @@
   },
   "account": {
     "bandItems": {
-      "101": 7,
-      "102": 7,
-      "103": 7,
-      "104": 7,
-      "105": 7,
-      "201": 9,
-      "202": 8,
-      "203": 9,
-      "204": 9,
-      "205": 9,
+      "101": 9,
+      "102": 9,
+      "103": 9,
+      "104": 9,
+      "105": 9,
+      "201": 11,
+      "202": 10,
+      "203": 11,
+      "204": 10,
+      "205": 11,
       "301": 12,
       "302": 11,
       "303": 12,
-      "304": 11,
+      "304": 12,
       "305": 12,
       "401": 12,
       "402": 12,
-      "403": 12,
-      "404": 12,
+      "403": 13,
+      "404": 13,
       "405": 12,
       "501": 12,
-      "502": 11,
-      "503": 12,
+      "502": 12,
+      "503": 13,
       "504": 12,
       "505": 12
     },
     "characterRanks": {
-      "1": 24,
-      "2": 23,
-      "3": 28,
-      "4": 24,
-      "5": 23,
+      "1": 25,
+      "2": 26,
+      "3": 29,
+      "4": 27,
+      "5": 25,
       "6": 31,
-      "7": 30,
-      "8": 26,
-      "9": 28,
-      "10": 31,
+      "7": 32,
+      "8": 28,
+      "9": 30,
+      "10": 32,
       "11": 24,
       "12": 25,
-      "13": 28,
+      "13": 29,
       "14": 25,
-      "15": 25,
-      "16": 26,
+      "15": 27,
+      "16": 27,
       "17": 27,
       "18": 24,
-      "19": 23,
+      "19": 24,
       "20": 26,
-      "21": 26,
+      "21": 25,
       "22": 28,
-      "23": 21,
-      "24": 23,
-      "25": 22
+      "23": 22,
+      "24": 24,
+      "25": 24
     },
-    "tgwCardRank": 12
+    "tgwCardRank": 13
   }
 }
